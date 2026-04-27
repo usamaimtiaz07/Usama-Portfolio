@@ -1,5 +1,5 @@
 /**
- * Production server for Railway (and local preview).
+ * Production server for Node hosting (and local preview).
  * Serves the Vite build (dist/) with SPA fallback so client-side routes work.
  */
 import { createServer } from 'node:http';
