@@ -20,9 +20,13 @@ npm run build
 npm start
 ```
 
-## Deploy (Railway)
+## Deploy (Netlify)
 
-Set **Root Directory** to `Client` in Railway service settings. See `Client/DEPLOY-RAILWAY.md` for full steps.
+Set the following in Netlify:
+
+- **Base directory:** `Client`
+- **Build command:** `npm run build`
+- **Publish directory:** `dist`
 
 ## Repository
 
