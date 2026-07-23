@@ -4,12 +4,12 @@
  */
 
 export const portfolio = {
-  // Personal / Hero (from LinkedIn)
+  // Personal / Hero
   personal: {
     name: "Usama Imtiaz",
-    title: "Software Engineer",
+    title: "Business Central Technical Developer",
     tagline:
-      "AL Developer at TMR Consulting. Building intelligent, data-driven business solutions with ERP systems, AI, and full-stack development. Passionate about process automation and scalable web applications.",
+      "AL Developer at TMR Consulting (Microsoft Gold Partner). Designing and customizing Microsoft Dynamics 365 Business Central solutions, AL extensions, integrations, and reports for local and international clients.",
     image: "/assets/avatar.png",
     resumeUrl: "#",
     github: "https://github.com",
@@ -17,29 +17,36 @@ export const portfolio = {
     twitter: "",
   },
 
-  // About section (from LinkedIn – Total Experience: 7 months)
+  // About section
   about: {
     heading: "About Me",
-    body: `Motivated ERP Systems and AI Development enthusiast with a strong interest in building intelligent, data-driven business solutions. Currently learning and working on: ERP systems fundamentals, business process automation, AI basics for ERP optimization, and data analytics using Python & SQL.
+    body: `Business Central Technical Developer at TMR Consulting (Microsoft Gold Partner), focused on Microsoft Dynamics 365 Business Central—AL extensions, RDLC/Word reports, on-prem and cloud environments, and third-party integrations via REST APIs and OAuth 2.0.
 
-I aim to contribute to ERP implementations enhanced with AI: demand & sales forecasting, inventory optimization, automated reporting & decision support, and process efficiency improvement. I have hands-on experience as a Full-Stack Developer (MERN Stack)—building scalable web applications with React, Redux, TypeScript, Node.js, Express, and MongoDB/PostgreSQL—and I continuously improve through self-learning and small projects. Open to entry-level roles, internships, and remote opportunities in ERP, AI, or data-driven systems.`,
+I deliver client-driven ERP solutions for organizations such as Exotic City, PLRA, NetCom, Intek, and ETSL (Dubai), including new modules like Payroll, upgrades, and cloud migrations. I also bring full-stack MERN experience (React, Node.js, .NET Core APIs) to bridge ERP with modern web services.`,
   },
 
-  // Work experience (from LinkedIn – TMR Consulting + CodersGlobe)
+  // Work experience
   experience: [
     {
-      company: "TMR Consulting",
-      role: "AL Developer",
+      company: "TMR Consulting (Microsoft Gold Partner)",
+      role: "Business Central Technical Developer",
       location: "Islamabad, Pakistan",
       period: "Apr 2025 – Present",
       website: "https://www.linkedin.com/company/tmr-consulting-pvt.-limited",
       logo: "/assets/tmr-logo.png",
       points: [
-        "Working on ERP systems and AI development for business solutions.",
-        "Learning and applying business process automation and AI basics for ERP optimization.",
-        "Using Python & SQL for data analytics and building intelligent, data-driven solutions.",
-        "Contributing to goals: demand & sales forecasting, inventory optimization, automated reporting & decision support, process efficiency improvement.",
-        "Improving skills through self-learning, hands-on practice, and small projects in Engineering and Technical (Specialist level).",
+        "Designed and implemented Microsoft Dynamics 365 Business Central solutions based on client business requirements.",
+        "Developed and customized AL extensions for local and international clients, including Exotic City, PLRA, NetCom, Intek, and ETSL (Dubai).",
+        "Customized RDLC and Word reports to improve reporting, data presentation, and compliance requirements.",
+        "Developed new modules, including Payroll solutions, and enhanced existing functionalities to meet client needs.",
+        "Utilized Visual Studio Code, Business Central Extensions, and Azure DevOps for development, testing, and documentation.",
+        "Installed, configured, and maintained Microsoft Dynamics 365 Business Central On-Premises environments.",
+        "Integrated Business Central with third-party applications using REST APIs and OAuth 2.0 authentication.",
+        "Assisted clients in migrating databases from on-premises environments to cloud platforms with minimal downtime.",
+        "Performed Microsoft Dynamics 365 Business Central upgrades and system enhancements.",
+        "Developed RESTful APIs using .NET Core and deployed services on local servers.",
+        "Created and maintained reports using SQL Server Reporting Services (SSRS).",
+        "Participated in client meetings, providing technical consultation and solution design for business process requirements.",
       ],
     },
     {
@@ -71,8 +78,20 @@ I aim to contribute to ERP implementations enhanced with AI: demand & sales fore
     },
   ],
 
-  // Skills (from LinkedIn – technical + ERP/AI), grouped for display
+  // Skills, grouped for display
   skills: [
+    "Microsoft Dynamics 365 Business Central",
+    "AL Language",
+    "AL Extensions",
+    "RDLC Reports",
+    "Word Reports",
+    "SSRS",
+    "Business Central On-Premises",
+    "Azure DevOps",
+    "OAuth 2.0",
+    "REST APIs",
+    ".NET Core",
+    "SQL",
     "React",
     "Redux",
     "TypeScript",
@@ -80,27 +99,30 @@ I aim to contribute to ERP implementations enhanced with AI: demand & sales fore
     "Express",
     "MongoDB",
     "PostgreSQL",
-    "Python",
-    "SQL",
-    "RESTful APIs",
     "Material UI",
     "Tailwind CSS",
     "ShadCN",
-    "UI/UX",
     "JWT",
-    "OAuth2",
     "Agile",
     "CI/CD",
-    "ERP",
-    "Process Optimization",
-    "Demand Forecasting",
-    "Inventory Optimization",
-    "Automated Reporting",
-    "Decision Support",
   ],
 
-  // Optional: group skills by category (LinkedIn-style). If not set, all skills show in one list.
   skillsByCategory: {
+    "Business Central & ERP": [
+      "Dynamics 365 Business Central",
+      "AL Language",
+      "AL Extensions",
+      "RDLC / Word Reports",
+      "SSRS",
+      "BC On-Premises & Cloud",
+      "Payroll Modules",
+    ],
+    "Integrations & APIs": [
+      "REST APIs",
+      "OAuth 2.0",
+      ".NET Core",
+      "Business Central APIs",
+    ],
     Frontend: [
       "React",
       "Redux",
@@ -108,57 +130,77 @@ I aim to contribute to ERP implementations enhanced with AI: demand & sales fore
       "Material UI",
       "Tailwind CSS",
       "ShadCN",
-      "UI/UX",
     ],
-    "Backend & APIs": [
+    "Backend & Data": [
       "Node.js",
       "Express",
       "MongoDB",
       "PostgreSQL",
-      "RESTful APIs",
+      "SQL",
       "JWT",
-      "OAuth2",
     ],
-    "ERP & Business": [
-      "ERP",
-      " Microsoft Dynamics 365",
-      " Business Central APIs",
-      " AL Language",
-      "Inventory Optimization",
-    ],
-    "Data & AI": ["SQL", "Data Analytics"],
-    "Tools & Methods": ["Agile", "CI/CD"],
+    "Tools & Methods": ["Visual Studio Code", "Azure DevOps", "Agile", "CI/CD"],
   },
 
-  // Projects (placeholder – add your real projects when ready)
+  // Projects – Business Central (TMR) + Full-Stack MERN (CodersGlobe)
   projects: [
     {
-      title: "Full-Stack Web Application",
+      title: "Business Central AL Extensions",
       description:
-        "Scalable MERN stack app with React, Node.js, Express, and MongoDB. RESTful APIs, JWT auth, and responsive UI with Tailwind.",
+        "Custom AL extensions for Dynamics 365 Business Central serving local and international clients including Exotic City, PLRA, NetCom, Intek, and ETSL (Dubai)—new modules, process automation, and client-specific workflows.",
       image:
         "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop",
-      tags: ["React", "Node.js", "MongoDB", "Tailwind"],
+      tags: ["AL", "Business Central", "Dynamics 365", "Azure DevOps"],
       link: "#",
       github: "#",
     },
     {
-      title: "SPA with Next.js",
+      title: "Payroll Module for Business Central",
       description:
-        "Single Page Application built with Next.js and TypeScript. Server-side rendering and modern UI with ShadCN components.",
+        "Designed and developed a Payroll solution as a Business Central extension—employee processing, calculations, and reporting tailored to client compliance and operational needs.",
       image:
-        "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=500&fit=crop",
-      tags: ["Next.js", "TypeScript", "ShadCN"],
+        "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=500&fit=crop",
+      tags: ["AL", "Payroll", "Business Central", "RDLC"],
       link: "#",
       github: "#",
     },
     {
-      title: "API & Backend Services",
+      title: "BC Integrations & .NET Core APIs",
       description:
-        "RESTful API design with Express, PostgreSQL, and Docker. Authentication, validation, and CI/CD pipeline integration.",
+        "Integrated Business Central with third-party apps using REST APIs and OAuth 2.0. Built .NET Core RESTful services, supported on-prem to cloud migrations, and BC upgrades with minimal downtime.",
       image:
         "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=500&fit=crop",
-      tags: ["Express", "PostgreSQL", "Docker", "CI/CD"],
+      tags: [".NET Core", "REST APIs", "OAuth 2.0", "SSRS"],
+      link: "#",
+      github: "#",
+    },
+    {
+      title: "Musafirnama",
+      description:
+        "Full-stack travel and tours platform built with the MERN stack—tour packages, bookings, and a responsive customer experience for Musafirnama Travels & Tours.",
+      image:
+        "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&h=500&fit=crop",
+      tags: ["React", "Node.js", "Express", "MongoDB"],
+      link: "#",
+      github: "#",
+    },
+    {
+      title: "Insaf Rent A Car",
+      description:
+        "Car rental web application with vehicle listings, booking flow, and admin management—scalable MERN stack UI and REST APIs for day-to-day rental operations.",
+      image:
+        "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&h=500&fit=crop",
+      tags: ["React", "Redux", "Node.js", "MongoDB"],
+      link: "#",
+      github: "#",
+    },
+    {
+      title: "Real CountDown",
+      description:
+        "Real-time countdown web app with a clean UI—event timers, live updates, and responsive layout built as a full-stack MERN project.",
+      image:
+        "https://images.unsplash.com/photo-1501139083538-0139583c060f?w=800&h=500&fit=crop",
+      tags: ["React", "TypeScript", "Node.js", "Tailwind"],
       link: "#",
       github: "#",
     },

@@ -13,7 +13,7 @@ function Projects() {
           Projects
         </h2>
         <p className="text-slate-300 mb-12 max-w-2xl">
-          A selection of recent work. Each project reflects real-world problems solved with modern tools.
+          Business Central / ERP work at TMR Consulting, plus full-stack MERN apps from CodersGlobe.
         </p>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, idx) => (
