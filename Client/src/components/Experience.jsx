@@ -7,57 +7,77 @@ function Experience() {
   if (experience.length === 0) return null;
 
   return (
-    <section id="experience" className="py-24 px-6 border-t border-slate-700/50">
-      <ScrollReveal className="max-w-4xl mx-auto">
-        <h2 className="section-heading text-2xl md:text-3xl font-bold text-white mb-12">
-          Experience
-        </h2>
-        <div className="space-y-10">
+    <section id="experience" className="relative border-t border-line px-6 py-28 lg:px-10 lg:py-36">
+      <p
+        className="pointer-events-none absolute left-6 top-20 font-display text-[clamp(6rem,18vw,14rem)] font-extrabold leading-none text-white/[0.03] select-none lg:left-10"
+        aria-hidden
+      >
+        02
+      </p>
+
+      <div className="relative mx-auto max-w-[1400px]">
+        <ScrollReveal className="mb-16 max-w-2xl lg:mb-24">
+          <p className="section-kicker mb-4">Career</p>
+          <h2 className="section-title text-4xl md:text-5xl lg:text-6xl">
+            Where I&apos;ve
+            <br />
+            made impact.
+          </h2>
+        </ScrollReveal>
+
+        <div className="space-y-0">
           {experience.map((job, idx) => (
-            <div
+            <ScrollReveal
               key={idx}
-              className="rounded-2xl bg-slate-800/40 backdrop-blur-sm p-6 md:p-8 border border-slate-600/50 shadow-sm card-lift"
+              stagger={idx * 80}
+              className="group grid gap-6 border-t border-line py-12 lg:grid-cols-12 lg:gap-10 lg:py-16"
             >
-              <div className="flex flex-wrap items-baseline justify-between gap-2 mb-4">
-                <div className="flex items-center gap-4">
+              <div className="lg:col-span-3">
+                <p className="font-display text-sm font-semibold tracking-wide text-sand">
+                  0{idx + 1}
+                </p>
+                <time className="mt-3 block text-sm text-muted">{job.period}</time>
+                <p className="mt-1 text-sm text-muted">{job.location}</p>
+              </div>
+
+              <div className="lg:col-span-4">
+                <div className="flex items-start gap-4">
                   {job.logo && (
                     <img
                       src={job.logo}
-                      alt={job.company}
-                      className="w-12 h-12 rounded-lg object-contain bg-white/5 shrink-0"
+                      alt=""
+                      className="h-12 w-12 shrink-0 rounded-xl border border-line bg-panel object-contain p-1.5"
                     />
                   )}
                   <div>
-                    <h3 className="text-lg font-semibold text-white">
+                    <h3 className="font-display text-2xl font-bold text-snow transition group-hover:text-accent-bright md:text-3xl">
                       {job.role}
                     </h3>
                     <a
                       href={job.website}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-indigo-400 font-medium hover:text-indigo-300 hover:underline"
+                      className="mt-2 inline-block text-sm font-medium text-fog hover:text-sand"
+                      data-cursor="hover"
                     >
-                      {job.company}
+                      {job.company} ↗
                     </a>
-                    <p className="text-slate-500 text-sm mt-1">{job.location}</p>
                   </div>
                 </div>
-                <span className="text-slate-400 text-sm font-medium">
-                  {job.period}
-                </span>
               </div>
-              <ul className="space-y-2">
-                {job.points.map((point, i) => (
-                  <li key={i} className="flex gap-2 text-slate-300 text-sm">
-                    <span className="text-indigo-500 mt-1.5 shrink-0">•</span>
+
+              <ul className="space-y-3 lg:col-span-5">
+                {job.points.slice(0, 5).map((point, i) => (
+                  <li key={i} className="flex gap-3 text-sm leading-relaxed text-muted">
+                    <span className="mt-2 h-px w-4 shrink-0 bg-sand" aria-hidden />
                     {point}
                   </li>
                 ))}
               </ul>
-            </div>
+            </ScrollReveal>
           ))}
         </div>
-      </ScrollReveal>
+      </div>
     </section>
   );
 }

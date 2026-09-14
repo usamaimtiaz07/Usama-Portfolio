@@ -7,27 +7,23 @@ function Footer() {
   const text = footer.text.replace('{year}', String(year));
 
   return (
-    <footer className="py-8 px-6 border-t border-slate-700/80 bg-slate-900/95 text-center text-slate-400 text-sm">
-      <div className="max-w-4xl mx-auto">
-        {portfolio.contact?.linkedin && (
-          <a
-            href={portfolio.contact.linkedin}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-indigo-400 hover:text-indigo-300 transition-colors mb-4"
-          >
-            <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-            </svg>
-            LinkedIn
-          </a>
-        )}
-        <p>{text}</p>
-        {footer.showCredits && (
-          <p className="mt-2 text-slate-500 text-xs">
-            Portfolio template. Edit <code className="bg-slate-800 px-1 rounded">src/data/portfolio.js</code> to customize.
-          </p>
-        )}
+    <footer className="border-t border-line px-6 py-8 lg:px-10">
+      <div className="mx-auto flex max-w-[1400px] flex-col items-center justify-between gap-4 sm:flex-row">
+        <a href="#" className="font-display text-sm font-bold text-snow" data-cursor="hover">
+          UI<span className="text-sand">.</span>
+        </a>
+        <p className="text-xs text-muted md:text-sm">{text}</p>
+        <a
+          href="#hero"
+          onClick={(e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }}
+          className="text-xs font-semibold tracking-wide text-muted uppercase transition hover:text-accent-bright"
+          data-cursor="hover"
+        >
+          Back to top ↑
+        </a>
       </div>
     </footer>
   );

@@ -9,7 +9,7 @@ export const portfolio = {
     name: "Usama Imtiaz",
     title: "Business Central Technical Developer",
     tagline:
-      "AL Developer at TMR Consulting (Microsoft Gold Partner). Designing and customizing Microsoft Dynamics 365 Business Central solutions, AL extensions, integrations, and reports for local and international clients.",
+      "AL extensions, integrations, and reports for Dynamics 365 Business Central — built for local and international clients.",
     image: "/assets/avatar.png",
     resumeUrl: "#",
     github: "https://github.com",
@@ -142,6 +142,32 @@ I deliver client-driven ERP solutions for organizations such as Exotic City, PLR
     "Tools & Methods": ["Visual Studio Code", "Azure DevOps", "Agile", "CI/CD"],
   },
 
+  // Featured sticky case study (scroll story)
+  featured: {
+    eyebrow: "Featured case study",
+    title: "Payroll Module for Business Central",
+    image:
+      "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=800&fit=crop",
+    url: "business-central / payroll",
+    steps: [
+      {
+        label: "Problem",
+        heading: "Payroll that didn't fit the ERP.",
+        body: "Clients needed compliant payroll inside Dynamics 365 Business Central — not a bolted-on spreadsheet workflow.",
+      },
+      {
+        label: "Approach",
+        heading: "AL extension, end to end.",
+        body: "Designed and shipped a Business Central extension covering employee processing, calculations, and RDLC reporting tailored to local compliance.",
+      },
+      {
+        label: "Result",
+        heading: "One system. Cleaner ops.",
+        body: "Unified payroll inside BC — fewer handoffs, clearer reports, and a foundation teams could extend without leaving the ERP.",
+      },
+    ],
+  },
+
   // Projects – Business Central (TMR) + Full-Stack MERN (CodersGlobe)
   projects: [
     {
@@ -151,6 +177,7 @@ I deliver client-driven ERP solutions for organizations such as Exotic City, PLR
       image:
         "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop",
       tags: ["AL", "Business Central", "Dynamics 365", "Azure DevOps"],
+      category: "bc",
       link: "#",
       github: "#",
     },
@@ -161,6 +188,7 @@ I deliver client-driven ERP solutions for organizations such as Exotic City, PLR
       image:
         "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=500&fit=crop",
       tags: ["AL", "Payroll", "Business Central", "RDLC"],
+      category: "bc",
       link: "#",
       github: "#",
     },
@@ -171,6 +199,7 @@ I deliver client-driven ERP solutions for organizations such as Exotic City, PLR
       image:
         "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=500&fit=crop",
       tags: [".NET Core", "REST APIs", "OAuth 2.0", "SSRS"],
+      category: "bc",
       link: "#",
       github: "#",
     },
@@ -181,6 +210,7 @@ I deliver client-driven ERP solutions for organizations such as Exotic City, PLR
       image:
         "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&h=500&fit=crop",
       tags: ["React", "Node.js", "Express", "MongoDB"],
+      category: "mern",
       link: "#",
       github: "#",
     },
@@ -191,6 +221,7 @@ I deliver client-driven ERP solutions for organizations such as Exotic City, PLR
       image:
         "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&h=500&fit=crop",
       tags: ["React", "Redux", "Node.js", "MongoDB"],
+      category: "mern",
       link: "#",
       github: "#",
     },
@@ -201,6 +232,7 @@ I deliver client-driven ERP solutions for organizations such as Exotic City, PLR
       image:
         "https://images.unsplash.com/photo-1501139083538-0139583c060f?w=800&h=500&fit=crop",
       tags: ["React", "TypeScript", "Node.js", "Tailwind"],
+      category: "mern",
       link: "#",
       github: "#",
     },
